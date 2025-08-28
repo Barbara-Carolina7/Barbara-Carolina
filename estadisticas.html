@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Estadísticas</title>
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+</head>
+
+<body>
+    <h2>Estadísticas</h2>
+
+    <table id="miTabla">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Producto</th>
+                <th>Ventas</th>
+                <th>Precio</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Polera</td>
+                <td>10</td>
+                <td>5000</td>
+                <td>50000</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Pantalón</td>
+                <td>5</td>
+                <td>10000</td>
+                <td>50000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Zapatillas</td>
+                <td>3</td>
+                <td>20000</td>
+                <td>60000</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Gorro</td>
+                <td>7</td>
+                <td>3000</td>
+                <td>21000</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Chaqueta</td>
+                <td>2</td>
+                <td>25000</td>
+                <td>50000</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Mochila</td>
+                <td>4</td>
+                <td>8000</td>
+                <td>32000</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Bufanda</td>
+                <td>6</td>
+                <td>4000</td>
+                <td>24000</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Guantes</td>
+                <td>8</td>
+                <td>2000</td>
+                <td>16000</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Camisa</td>
+                <td>5</td>
+                <td>7000</td>
+                <td>35000</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Short</td>
+                <td>9</td>
+                <td>4000</td>
+                <td>36000</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <form onsubmit="return validarFormulario()">
+        <input id="nombre" placeholder="Nombre"><br>
+        <input id="correo" placeholder="Correo"><br>
+        <textarea id="mensaje" placeholder="Mensaje"></textarea><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <script src="funciones.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('#miTabla').DataTable();
+        });
+    </script>
+    <script src="funciones.js"
+    > </script>
+</body>
+
+</html>
